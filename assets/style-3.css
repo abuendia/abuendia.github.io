@@ -106,7 +106,7 @@ h2 { font-size: 1.65rem; letter-spacing: -0.02em; }
 .publication-category { margin: 1.7rem 0 1rem; }
 .paper { display: grid; grid-template-columns: 140px minmax(0, 1fr); gap: 1.5rem; align-items: start; }
 .paper-icon { display: block; width: 140px; height: 100px; object-fit: contain; object-position: center top; }
-.paper-details { min-width: 0; }
+.paper-details { grid-column: 2; min-width: 0; }
 .paper-title { font-weight: 600; line-height: 1.5; text-decoration: none; }
 .paper-authors { margin: 0.3rem 0 0; color: var(--muted); font-size: 0.875rem; line-height: 1.65; }
 .paper-authors span { color: var(--ink); font-weight: 600; }
